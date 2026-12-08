@@ -1,0 +1,17 @@
+{
+    "version":  "0.6.0",
+    "build":  13,
+    "notes":  "Prima versiune publicată: sunet MP2 (TV 8, Columna), reconectare automată, Jurnal tehnic, actualizare din aplicație.",
+    "apks":  {
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.0/ClickTV-0.6.0-armeabi-v7a.apk",
+                                     "sha256":  "3a33360e775d28396728dffb7c799022d8c75d44873cd284c02e17d1ccec3f74",
+                                     "size":  20367456
+                                 },
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.0/ClickTV-0.6.0-arm64-v8a.apk",
+                                   "sha256":  "f4a421d8215c7831104e378ff5f4186e3e343b84c03a5df0a3bcbeafe921d94a",
+                                   "size":  22605344
+                               }
+             }
+}
