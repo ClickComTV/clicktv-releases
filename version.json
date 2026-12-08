@@ -1,17 +1,17 @@
 {
-    "version":  "0.6.1",
-    "build":  14,
-    "notes":  "Numerotare pe categorii (101, 201, 301...), la redeschidere pornește direct ultimul canal, ora arhivei automată.",
+    "version":  "0.6.2",
+    "build":  15,
+    "notes":  "Fără actualizare, aplicația poate funcționa mai lent sau cu erori. Actualizați cât mai curând.",
     "apks":  {
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.1/ClickTV-0.6.1-armeabi-v7a.apk",
-                                     "sha256":  "bcefcafd2e78b65f3cc3a650434e6efcc0db7f7bfe9025adf53de87cbb9972b8",
+                                     "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.2/ClickTV-0.6.2-armeabi-v7a.apk",
+                                     "sha256":  "c812e0784c48c9e2efc15245b5b2492497c4c77eb84bbb876d200feb684b5960",
                                      "size":  20383796
                                  },
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.1/ClickTV-0.6.1-arm64-v8a.apk",
-                                   "sha256":  "0a16f6a8102b4346bedc0b00ab8c3f9965bd6775ce49461fafa5518b48de85eb",
-                                   "size":  22605296
+                                   "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.2/ClickTV-0.6.2-arm64-v8a.apk",
+                                   "sha256":  "c9e4e5504d14bf18a66e8f63059f50ece8f6087a137c589883bea6697e4a1542",
+                                   "size":  22605292
                                }
              }
 }
