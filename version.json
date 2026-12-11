@@ -1,17 +1,17 @@
 {
-    "version":  "0.6.4",
-    "build":  17,
-    "notes":  "Fără actualizare, aplicația poate funcționa mai lent sau cu erori. Actualizați cât mai curând.",
+    "version":  "0.6.5",
+    "build":  18,
+    "notes":  "Îmbunătățiri de securitate.",
     "apks":  {
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.4/ClickTV-0.6.4-armeabi-v7a.apk",
-                                     "sha256":  "f288d8d9059c4984c8e1e1c367b49e75b62a629166aa950f4621cb9bb1f54a39",
-                                     "size":  20416660
+                                     "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.5/ClickTV-0.6.5-armeabi-v7a.apk",
+                                     "sha256":  "5ed117b8594eb67d1705a4f942e50a09b52e8afcd178f1bd7bef535f53534eb6",
+                                     "size":  19008200
                                  },
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.4/ClickTV-0.6.4-arm64-v8a.apk",
-                                   "sha256":  "483cbc701187ce931da48709e586f6784a625aaebab1180f4390ca4b0faefb34",
-                                   "size":  22605392
+                                   "url":  "https://github.com/ClickComTV/clicktv-releases/releases/download/v0.6.5/ClickTV-0.6.5-arm64-v8a.apk",
+                                   "sha256":  "afa9615c0f524b957b129d0614fc94c9b1230c0e071af3aedb8c787668e7b98f",
+                                   "size":  21426308
                                }
              }
 }
